@@ -1,0 +1,597 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Rama's Bakery | Fresh Homemade Cakes in Sector 102 Gurgaon</title>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600&family=Poppins:wght@300;400;500&family=Great+Vibes&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+<style>
+
+html{
+scroll-behavior:smooth;
+}
+
+body{
+margin:0;
+font-family:'Poppins', sans-serif;
+background:#fafafa;
+}
+
+/* HEADER IMAGE FIX */
+header{
+position:relative;
+width:100%;
+overflow:hidden;
+}
+
+.header-bg{
+width:100%;
+height:auto;
+display:block;
+}
+
+/* HEADER */
+
+header{
+position:relative;
+width:100%;
+height:70vh;
+min-height:420px;
+overflow:hidden;
+display:flex;
+flex-direction:column;
+align-items:center;
+justify-content:center;
+text-align:center;
+}
+
+.header-bg{
+position:absolute;
+top:0;
+left:0;
+width:100%;
+height:100%;
+object-fit:cover;
+z-index:-1;
+}
+
+/* LOGO */
+
+.logo{
+width:420px;
+max-width:85%;
+margin-bottom:10px;
+filter: drop-shadow(0 6px 12px rgba(0,0,0,0.4));
+}
+
+/* TEXT */
+
+.header-text{
+color:white;
+padding:10px;
+}
+
+.header-text h1{
+font-size:60px;
+margin:0;
+text-shadow:3px 3px 10px rgba(0,0,0,0.8);
+}
+
+.header-text p{
+font-size:22px;
+font-weight:500;
+text-shadow:3px 3px 10px rgba(0,0,0,0.9);
+}
+
+/* MOBILE FIX */
+
+@media (max-width:768px){
+
+header{
+height:60vh;
+}
+
+.logo{
+width:260px;
+}
+
+.header-text h1{
+font-size:36px;
+}
+
+.header-text p{
+font-size:16px;
+}
+
+}
+/* BIG RESPONSIVE LOGO */
+.logo{
+  width:500px;      /* big on desktop */
+  max-width:95%;    /* still fits mobile screen */
+  display:block;
+  margin:auto;
+  margin-bottom:10px;
+  filter: drop-shadow(0 6px 12px rgba(0,0,0,0.4));
+}
+
+@media (max-width:768px){
+  .logo{
+    width:350px;   /* bigger on phones */
+  }
+}
+
+/* BOTTOM TEXT */
+.header-text{
+position:absolute;
+bottom:40px;
+left:50%;
+transform:translateX(-50%);
+text-align:center;
+color:white;
+width:100%;
+}
+
+/* BIG CLEAR TEXT */
+.header-text h1{
+font-size:75px;        /* bigger title */
+margin:0;
+letter-spacing:2px;
+text-shadow:4px 4px 10px rgba(0,0,0,0.8);
+}
+
+.header-text p{
+font-size:24px;
+font-weight:500;
+text-shadow:3px 3px 10px rgba(0,0,0,0.9);
+}
+
+header h1{
+font-size:50px;
+margin:0;
+text-shadow:2px 2px 6px black;
+}
+
+header p{
+font-size:18px;
+text-shadow:2px 2px 6px black;
+}
+
+header h1{
+margin:0;
+font-size:50px;
+color:#ffffff;   /* Rama's Bakery color */
+text-shadow:1px 1px 3px rgba(0,0,0,0.4);
+}
+
+header p{
+font-size:18px;
+color:white;
+font-weight:500;
+text-shadow:2px 2px 6px black;
+}
+
+/* Heading Font Style */
+h1,h2,h3{
+font-family:'Playfair Display', serif;
+}
+
+/* NAVIGATION */
+
+nav{
+background:#333;
+padding:12px;
+text-align:center;
+}
+
+nav a{
+color:white;
+margin:15px;
+text-decoration:none;
+font-size:18px;
+cursor:pointer;
+}
+
+nav a:hover{
+color:#ff6b6b;
+}
+
+/* SECTIONS */
+
+section{
+padding:40px;
+text-align:center;
+}
+
+/* HOME CAKE IMAGES */
+
+.home-gallery img{
+width:260px;
+height:auto;
+margin:10px;
+border-radius:10px;
+}
+
+/* GALLERY (Fresh Bakes and others) - same size and shape as home cakes */
+.gallery img {
+    width: 260px;       /* same as home-gallery */
+    height: 260px;      /* make square to match home-gallery shape */
+    object-fit: cover;  /* crops images nicely without stretching */
+    margin: 10px;
+    border-radius: 10px;
+}
+
+/* BUTTON */
+
+.button{
+display:inline-block;
+padding:12px 20px;
+background:#ff6b6b;
+color:white;
+text-decoration:none;
+border-radius:6px;
+margin-top:20px;
+cursor:pointer;
+}
+
+.phone-contact{
+margin-top:10px;
+font-size:18px;
+color:#333;
+display:flex;
+justify-content:center;
+align-items:center;
+gap:8px;
+}
+
+/* Phone number link style */
+.phone-contact a{
+text-decoration:none;
+color:#333;
+font-weight:500;
+}
+
+/* Phone icon style */
+.phone-contact i{
+color:#ff6b6b;
+font-size:18px;
+animation:phonePulse 1.5s infinite;
+}
+
+/* Animation */
+@keyframes phonePulse{
+0%{
+transform:scale(1);
+}
+50%{
+transform:scale(1.25);
+}
+100%{
+transform:scale(1);
+}
+}
+
+/* SPECIALITY */
+
+.speciality{
+background:#fff3cd;
+}
+
+.speciality h2{
+font-family:'Great Vibes', cursive;
+font-size:50px;
+color:#ff6b6b;
+margin-bottom:20px;
+letter-spacing:1px;
+animation:headingFloat 3s ease-in-out infinite;
+}
+
+/* MENU */
+
+.menu{
+font-size:18px;
+line-height:35px;
+}
+
+/* FOOTER */
+
+footer{
+background:#333;
+color:white;
+text-align:center;
+padding:20px;
+}
+
+/* WHATSAPP BUTTON */
+
+.whatsapp{
+position:fixed;
+bottom:20px;
+right:20px;
+background:#25D366;
+color:white;
+padding:15px 20px;
+border-radius:30px;
+text-decoration:none;
+font-size:18px;
+}
+
+/* MENU POPUP */
+
+.popup{
+display:none;
+position:fixed;
+top:0;
+left:0;
+width:100%;
+height:100%;
+background:rgba(0,0,0,0.8);
+justify-content:center;
+align-items:center;
+}
+
+.menu-image{
+max-width:90%;
+max-height:90%;
+border-radius:10px;
+}
+
+.close{
+position:absolute;
+top:20px;
+right:40px;
+font-size:40px;
+color:white;
+cursor:pointer;
+}
+
+.insta{
+color:white;
+margin-left:10px;
+font-size:18px;
+text-decoration:none;
+}
+
+.insta:hover{
+color:#ff6b6b;
+}
+/* ABOUT SECTION */
+
+.about{
+background:white;
+max-width:800px;
+margin:60px auto;
+padding:40px;
+border-radius:15px;
+box-shadow:0 10px 30px rgba(0,0,0,0.1);
+}
+
+.about h2{
+font-family:'Great Vibes', cursive;
+font-size:50px;
+color:#ff6b6b;
+margin-bottom:20px;
+}
+
+.about p{
+font-size:18px;
+line-height:1.8;
+color:#555;
+}
+/* Fresh Bakes Title Style */
+
+#freshbakes h2{
+font-family:'Great Vibes', cursive;
+font-size:55px;
+color:#ff6b6b;
+letter-spacing:2px;
+}
+
+/* Stylish Contact Heading */
+#contact h2 {
+font-family:'Great Vibes', cursive;
+font-size:50px;
+color:#ff6b6b;
+margin-bottom:20px;
+letter-spacing:1px;
+}
+
+/* Stylish Location Heading */
+#contact h3{
+font-family:'Great Vibes', cursive;
+font-size:45px;
+color:#ff6b6b;
+margin-top:30px;
+letter-spacing:1px;
+}
+/* Stylish Menu Heading */
+#menu h2 {
+    font-family: 'Great Vibes', cursive;
+    font-size:50px;       /* same size as other headings */
+    color:#ff6b6b;        /* bakery pink color */
+    margin-bottom:20px;
+    letter-spacing:1px;
+}
+
+/* Heading animation */
+@keyframes headingFloat{
+0%{transform:translateY(0);}
+50%{transform:translateY(-5px);}
+100%{transform:translateY(0);}
+}
+
+/* Apply animation to all section headings */
+#menu h2,
+#contact h2,
+#contact h3,
+#freshbakes h2,
+.about h2{
+animation:headingFloat 3s ease-in-out infinite;
+}
+
+</style>
+
+</head>
+
+<body>
+
+<header>
+
+<img src="bg.jpeg" class="header-bg">
+
+<!-- TOP LOGO -->
+<img src="logo.png" class="logo">
+
+<!-- BOTTOM TEXT -->
+<div class="header-text">
+</div>
+
+</header>
+<nav>
+
+<a href="#home">Home</a>
+<a href="#" onclick="openMenu()">Menu</a>
+<a href="#cakes">Cakes</a>
+<a href="#freshbakes">Fresh Bakes</a>
+<a href="#contact">Contact / Order</a>
+
+</nav>
+
+<section id="cakes">
+
+<h2 style="font-family:'Great Vibes',cursive;font-size:55px;color:#ff6b6b;">Fresh Homemade Cakes</h2>
+
+<div class="home-gallery">
+
+<img src="cake1.jpeg">
+<img src="cake2.jpeg">
+<img src="cake3.jpeg">
+<img src="cake4.jpeg">
+
+</div>
+
+<a href="gallery.html" target="_blank" class="button">View All Photos</a>
+
+</section>
+
+<section class="about">
+
+<h2>About Rama's Bakery</h2>
+
+<p>
+Rama’s Bakery brings you freshly baked homemade cakes and cookies made with love and quality ingredients.
+We specialise in customised birthday cakes, celebration cakes and delicious baked treats for every occasion
+in Sector 102 Gurgaon.
+</p>
+
+</section>
+
+<section class="speciality">
+
+<h2>Our Speciality</h2>
+
+<p>✔ Fresh Homemade Cakes</p>
+<p>✔ Pure Ghee Cookies</p>
+<p>✔ Healthy Cakes (No Maida No Sugar)</p>
+<p>✔ Customised Birthday Cakes</p>
+<p>✔ Taste the Love of Maa in Every Bite</p>
+
+</section>
+
+<section id="menu">
+
+<h2>Menu</h2>
+
+<button class="button" onclick="openMenu()">View Full Menu</button>
+
+</section>
+
+<div id="menuPopup" class="popup">
+
+<span class="close" onclick="closeMenu()">×</span>
+
+<img src="menu.jpeg" class="menu-image">
+
+</div>
+
+<section id="freshbakes">
+
+<h2>Fresh Bakes</h2>
+
+<div class="gallery">
+
+<img src="c1.jpeg">
+<img src="c2.jpeg">
+<img src="c3.jpeg">
+</div>
+
+</section>
+<section id="contact">
+<h2>Contact</h2>
+
+<button class="button" onclick="openContact()">View Contact Card</button>
+
+<div class="phone-contact">
+<i class="fa-solid fa-phone"></i>
+<a href="tel:7016765102">7016765102</a>
+</div>
+
+<h3>Location</h3>
+
+<iframe
+src="https://maps.google.com/maps?q=sector%20102%20gurgaon&t=&z=13&ie=UTF8&iwloc=&output=embed"
+width="100%" height="300" style="border:0;">
+</iframe>
+
+</section>
+
+<!-- CONTACT POPUP -->
+
+<div id="contactPopup" class="popup">
+
+<span class="close" onclick="closeContact()">×</span>
+
+<img src="contact.png" class="menu-image">
+
+</div>
+
+<footer>
+
+<p>
+© 2026 Rama's Bakery | Fresh Homemade Cakes
+
+<a href="https://www.instagram.com/ramaskitchenbakery/" target="_blank" class="insta">
+<i class="fa-brands fa-instagram"></i>
+</a>
+
+</p>
+
+</footer>
+
+<a class="whatsapp" href="https://wa.me/917016765102" target="_blank">
+Order Cake on WhatsApp
+</a>
+
+<script>
+
+function openMenu(){
+document.getElementById("menuPopup").style.display="flex";
+}
+
+function closeMenu(){
+document.getElementById("menuPopup").style.display="none";
+}
+
+function openContact(){
+document.getElementById("contactPopup").style.display="flex";
+}
+
+function closeContact(){
+document.getElementById("contactPopup").style.display="none";
+}
+
+</script>
+</body>
+</html>
